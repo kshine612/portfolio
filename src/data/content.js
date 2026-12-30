@@ -15,6 +15,7 @@ export const PROFILE = {
   email: "krissajiyani020@gmail.com",
   github: "https://github.com/kshine612",
   linkedin: "https://www.linkedin.com/in/krissa-jiyani-48115631b/",
+  twitter: "https://x.com/JiyaniKris91740",
 };
 
 export const EDUCATION = [

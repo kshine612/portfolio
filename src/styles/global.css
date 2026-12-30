@@ -78,7 +78,11 @@
 }
 
 .pf-nav { position: sticky; top: 16px; z-index: 20; padding: 0 20px; }
+<<<<<<< HEAD
 .pf-nav-inner { max-width: 980px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 12px 20px; border-radius: 999px; }
+=======
+.pf-nav-inner { max-width: 940px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 12px 20px; border-radius: 999px; }
+>>>>>>> 055b3cdcb9bebd3b761799874f31166126af164b
 .pf-nav-name { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 16px; color: var(--heading); text-decoration: none; }
 .pf-nav-links { display: flex; gap: 2px; }
 .pf-nav-link { background: none; border: none; color: var(--text-soft); font-family: inherit; font-size: 13.5px; padding: 7px 11px; border-radius: 999px; cursor: pointer; text-decoration: none; white-space: nowrap; transition: background 0.2s ease, color 0.2s ease; }
@@ -89,7 +93,11 @@
 .pf-theme-toggle:hover { transform: scale(1.08) rotate(15deg); }
 
 .pf-hero { position: relative; z-index: 1; min-height: 92vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 90px 20px 40px; text-align: center; }
+<<<<<<< HEAD
 .pf-hero-card { max-width: 920px; padding: 48px 44px; opacity: 0; transform: translateY(16px) scale(0.98); transition: opacity 0.8s ease, transform 0.8s ease; }
+=======
+.pf-hero-card { max-width: 820px; padding: 48px 44px; opacity: 0; transform: translateY(16px) scale(0.98); transition: opacity 0.8s ease, transform 0.8s ease; }
+>>>>>>> 055b3cdcb9bebd3b761799874f31166126af164b
 .pf-hero-card.is-in { opacity: 1; transform: translateY(0) scale(1); }
 .pf-hero-grid { display: flex; align-items: center; gap: 42px; text-align: left; }
 .pf-hero-text { flex: 1; min-width: 0; }
@@ -139,12 +147,21 @@
 .pf-scroll-cue { margin-top: 44px; background: none; border: none; color: var(--text-soft); cursor: pointer; animation: bob 2s ease-in-out infinite; }
 @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
 
+<<<<<<< HEAD
 .pf-section { position: relative; z-index: 1; max-width: 850px; margin: 0 auto; padding: 60px 20px; scroll-margin-top: 90px; }
 .pf-about-card { padding: 26px 28px; }
 .pf-about-card p { margin: 0 0 14px 0; font-size: 15.5px; line-height: 1.65; }
 .pf-about-card p:last-child { margin-bottom: 0; }
 .pf-section-label { font-size: 16px; color: var(--accent-2); margin: 0 0 6px 0; font-weight: 500; }
 .pf-section-title { font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 600; margin: 0 0 28px 0; color: var(--heading); }
+=======
+.pf-section { position: relative; z-index: 1; max-width: 780px; margin: 0 auto; padding: 60px 20px; scroll-margin-top: 90px; }
+.pf-about-card { padding: 26px 28px; }
+.pf-about-card p { margin: 0 0 14px 0; font-size: 15.5px; line-height: 1.65; }
+.pf-about-card p:last-child { margin-bottom: 0; }
+.pf-section-label { font-size: 13px; color: var(--accent-2); margin: 0 0 6px 0; font-weight: 500; }
+.pf-section-title { font-family: 'Space Grotesk', sans-serif; font-size: 27px; font-weight: 600; margin: 0 0 28px 0; color: var(--heading); }
+>>>>>>> 055b3cdcb9bebd3b761799874f31166126af164b
 
 .pf-timeline { display: flex; flex-direction: column; gap: 14px; }
 .pf-timeline-row { display: flex; gap: 16px; align-items: flex-start; padding: 18px 22px; }
@@ -261,6 +278,7 @@
 /* Skills: grouped view on the "All" tab */
 .pf-skill-group + .pf-skill-group { margin-top: 18px; }
 .pf-skill-group-label { margin: 0 0 8px 0; font-size: 13px; font-weight: 500; color: var(--heading); }
+<<<<<<< HEAD
 
 /* ============================================================
    WIDE-SCREEN MARGINS: side rails + ribbons (hidden below 1240px,
@@ -328,3 +346,5 @@
   .pf-margin-dust { animation: none; opacity: 0.5; }
   .pf-mark-dot, .pf-mark-label { transition: none; }
 }
+=======
+>>>>>>> 055b3cdcb9bebd3b761799874f31166126af164b

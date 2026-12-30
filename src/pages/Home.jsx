@@ -11,16 +11,22 @@ import Experience from "../components/Experience.jsx";
 import Achievements from "../components/Achievements.jsx";
 import Contact from "../components/Contact.jsx";
 import Footer from "../components/Footer.jsx";
+<<<<<<< HEAD
 import MarginRibbons from "../components/MarginRibbons.jsx";
 import SideRails from "../components/SideRails.jsx";
 import useDrawProgress from "../hooks/useDrawProgress.js";
+=======
+>>>>>>> 055b3cdcb9bebd3b761799874f31166126af164b
 import { NAV } from "../data/content.js";
 
 export default function Home() {
   const [active, setActive] = useState("");
   const sectionRefs = useRef({});
   const location = useLocation();
+<<<<<<< HEAD
   useDrawProgress();
+=======
+>>>>>>> 055b3cdcb9bebd3b761799874f31166126af164b
 
   const registerRef = (id, el) => {
     sectionRefs.current[id] = el;
@@ -74,9 +80,13 @@ export default function Home() {
   return (
     <div className="pf theme-light">
       <Decor />
+<<<<<<< HEAD
       <MarginRibbons active={active} onSectionClick={scrollTo} />
       <Nav active={active} onSectionClick={scrollTo} />
       <SideRails />
+=======
+      <Nav active={active} onSectionClick={scrollTo} />
+>>>>>>> 055b3cdcb9bebd3b761799874f31166126af164b
       <Hero onScrollTo={scrollTo} />
       <About registerRef={registerRef} />
       <Education registerRef={registerRef} />

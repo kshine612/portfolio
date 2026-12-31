@@ -44,11 +44,7 @@ export default function Gallery() {
           <ArrowLeft size={14} /> Back to portfolio
         </Link>
         <h1 className="pf-page-title">Gallery</h1>
-<<<<<<< HEAD
-        <p className="pf-page-sub">A few photos of {PROFILE.name.split(" ")[0]} — more get added over time.</p>
-=======
         <p className="pf-page-sub">A few photos of me — more get added over time.</p>
->>>>>>> 055b3cdcb9bebd3b761799874f31166126af164b
       </div>
 
       <div className="pf-gallery-wrap">
